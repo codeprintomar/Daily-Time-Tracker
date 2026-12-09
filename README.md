@@ -2,6 +2,8 @@
 
 > وزّع ساعات يومك الـ24 على أنشطتك وتابع وقتك، من المتصفح ومن غير حساب.
 
+🔗 **جرّبه:** https://daily-time-tracker.wasmer.app/
+
 **Daily Time Tracker** is a free daily time planner and tracker made by [CodePrint](https://code-print.wasmer.app/). One HTML file, Arabic and English, works on phone and desktop. Your data stays in your browser.
 
 ## عن البرنامج
